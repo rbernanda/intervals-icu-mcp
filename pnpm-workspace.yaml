@@ -5,3 +5,6 @@ onlyBuiltDependencies:
 # These consumers use the retained Minimatch/match API; lint and CI verify compatibility.
 overrides:
   'minimatch@>=7.0.0 <11.0.1': 11.0.8
+  # Resolve high-severity audit findings in these transitive versions.
+  'cross-spawn@7.0.6': 7.1.1
+  'ws@8.21.0': 8.23.0
